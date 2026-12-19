@@ -1,0 +1,6 @@
+numpy
+scipy
+scikit-learn
+# Optional, for loading real EEG files and the next steps:
+mne
+# torch
